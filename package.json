@@ -1,0 +1,11 @@
+{
+  "name": "amoo-lan-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LAN OpenAI-compatible gateway for StepX Amoo/OpenClaw",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node src/index.cjs",
+    "test": "node --test"
+  }
+}
